@@ -15,3 +15,7 @@
 4.- Install RIZE package using (inside RIZE folder):
 
 `npm install`
+
+5.- Run RIZE (Linux/developer mode):
+
+`npm start`
