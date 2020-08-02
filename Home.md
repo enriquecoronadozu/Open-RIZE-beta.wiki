@@ -20,7 +20,7 @@
 
 https://github.com/enriquecoronadozu/RIZE/releases/download/v1.0/OpenRizeExamples.zip
 
-6.- Copy and paste **animations** and **projects** folders inside the RIZE main folder (in Ubuntu is located in Documents).
+6.- Unzip, copy and paste **animations** and **projects** folders inside the RIZE main folder (in Ubuntu is located in Documents).
 
 7.- Run RIZE (Linux/developer mode):
 
