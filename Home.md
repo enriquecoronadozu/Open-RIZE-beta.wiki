@@ -16,6 +16,12 @@
 
 `npm install`
 
-5.- Run RIZE (Linux/developer mode):
+5.- Basic example and NAO/Pepper set of animations in:
+
+https://github.com/enriquecoronadozu/RIZE/releases/download/v1.0/OpenRizeExamples.zip
+
+6.- Copy and paste **animations** and **projects** folders inside the RIZE main folder (in Ubuntu is located in Documents).
+
+7.- Run RIZE (Linux/developer mode):
 
 `npm start`
