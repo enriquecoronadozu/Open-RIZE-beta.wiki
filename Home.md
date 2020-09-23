@@ -1,4 +1,6 @@
-# Basic installation
+# Information for developers
+
+## How to install basic libraries of RIZE
 
 1.- Clone repository:
 
@@ -25,3 +27,10 @@ https://github.com/enriquecoronadozu/RIZE/releases/download/v1.0/OpenRizeExample
 7.- Run RIZE (Linux/developer mode):
 
 `npm start`
+
+## How to distribute Open RIZE in Windows and OSX
+
+Use the next command to build the Open Rize installer
+
+`npm run dist`
+ 
